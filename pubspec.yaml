@@ -47,6 +47,9 @@ dev_dependencies:
   # package. See that file for information about deactivating specific lint
   # rules and activating additional ones.
   flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+  flutter_native_splash: ^2.4.8
+  image: ^4.13.1
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
@@ -58,6 +61,8 @@ flutter:
   # included with your application, so that you can use the icons in
   # the material Icons class.
   uses-material-design: true
+  assets:
+    - assets/branding/solidrecord.png
 
   # To add assets to your application, add an assets section, like this:
   # assets:
@@ -86,6 +91,36 @@ flutter:
   #       - asset: fonts/TrajanPro.ttf
   #       - asset: fonts/TrajanPro_Bold.ttf
   #         weight: 700
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/branding/launcher.png
+  remove_alpha_ios: true
+  background_color_ios: '#F9F9F3'
+  adaptive_icon_background: '#F9F9F3'
+  adaptive_icon_foreground: assets/branding/solidrecord.png
+  adaptive_icon_foreground_inset: 22
+  web:
+    generate: true
+    image_path: assets/branding/launcher.png
+    background_color: '#F9F9F3'
+    theme_color: '#C65D3B'
+  windows:
+    generate: true
+    image_path: assets/branding/launcher.png
+    icon_size: 256
+
+flutter_native_splash:
+  color: '#F9F9F3'
+  image: assets/branding/solidrecord.png
+  android: true
+  ios: true
+  web: true
+  android_12:
+    color: '#F9F9F3'
+    image: assets/branding/android12_splash.png
+    icon_background_color: '#F9F9F3'
   #
   # For details regarding fonts from package dependencies,
   # see https://flutter.dev/to/font-from-package

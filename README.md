@@ -10,6 +10,7 @@ A personal Flutter notebook with warm paper colors and responsive layouts for ph
 - Organize with Personal, Work, and Ideas categories, five colors, and pins.
 - Archive and restore notes, switch between grid and list layouts, and sort by title or last edit.
 - Persist notes locally using `shared_preferences`. Six editable example notes appear on first launch only.
+- Branded native launch screens and a brief animated Flutter splash using the supplied SolidRecord logo. Reduced-motion settings skip the animation.
 
 ## Run
 
@@ -33,6 +34,18 @@ flutter build web
 Tests cover creating, editing, searching, deleting, persistence after reload, pinning, archiving, restoration, and mobile editing with the keyboard open.
 
 Notes stay on the current device or browser origin. There is no account or cloud sync. Clearing app data or browser site storage removes the notes. The release website is generated in `build/web`.
+
+## Branding
+
+The original logo is in `assets/branding/solidrecord.png`. To regenerate launcher icons and native splash screens after replacing it:
+
+```sh
+dart run tool/prepare_branding.dart
+dart run flutter_launcher_icons
+dart run flutter_native_splash:create
+```
+
+Rebuild and reinstall the app to see launcher icon changes. Android, iOS, web, and Windows icons are generated; native launch screens are generated for Android, iOS, and web. The animated Flutter splash runs on every supported platform.
 
 ## Git
 

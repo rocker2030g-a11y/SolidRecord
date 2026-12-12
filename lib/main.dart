@@ -3,6 +3,9 @@ import 'dart:convert';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'branding.dart';
+import 'splash_screen.dart';
+
 const ink = Color(0xFF292C26);
 const muted = Color(0xFF777C70);
 const paper = Color(0xFFF9F9F3);
@@ -49,7 +52,7 @@ class SolidRecordApp extends StatelessWidget {
         behavior: SnackBarBehavior.floating,
       ),
     ),
-    home: const LibraryScreen(),
+    home: const SplashScreen(child: LibraryScreen()),
   );
 }
 
@@ -668,7 +671,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
           children: [
             const Row(
               children: [
-                Icon(Icons.sticky_note_2_rounded, color: accent, size: 31),
+                AppLogo(size: 31),
                 SizedBox(width: 9),
                 Expanded(
                   child: FittedBox(

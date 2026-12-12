@@ -1,0 +1,35 @@
+{
+    "name": "SolidRecord",
+    "short_name": "SolidRecord",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#F9F9F3",
+    "theme_color": "#C65D3B",
+    "description": "A little space for big ideas. Your personal notes, collected.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}

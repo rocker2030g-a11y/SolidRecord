@@ -1,0 +1,35 @@
+# SolidRecord
+
+A personal Flutter notebook with warm paper colors and responsive layouts for phones, tablets, and desktops.
+
+## Features
+
+- Create and edit notes in a dedicated editor with word and character counts.
+- Search note titles, content, and categories as you type.
+- Delete notes with confirmation and protect unsaved edits when leaving the editor.
+- Organize with Personal, Work, and Ideas categories, five colors, and pins.
+- Archive and restore notes, switch between grid and list layouts, and sort by title or last edit.
+- Persist notes locally using `shared_preferences`. Six editable example notes appear on first launch only.
+
+## Run
+
+Use Flutter 3.50 or newer with Dart 3.14.3 or newer.
+
+```sh
+flutter pub get
+flutter run -d chrome
+```
+
+For Android, start an emulator or connect a device and run `flutter run`. iOS requires macOS and Xcode. For Windows, install the Visual Studio C++ desktop workload and enable Windows Developer Mode for plugin symlinks, then run `flutter run -d windows`.
+
+## Check and build
+
+```sh
+flutter analyze
+flutter test
+flutter build web
+```
+
+Tests cover creating, editing, searching, deleting, persistence after reload, pinning, archiving, restoration, and mobile editing with the keyboard open.
+
+Notes stay on the current device or browser origin. There is no account or cloud sync. Clearing app data or browser site storage removes the notes. The release website is generated in `build/web`.

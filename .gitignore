@@ -4,6 +4,8 @@
 *.pyc
 *.swp
 .DS_Store
+Thumbs.db
+Desktop.ini
 .atom/
 .build/
 .buildlog/
@@ -28,10 +30,14 @@ migrate_working_dir/
 **/ios/Flutter/.last_build_id
 .dart_tool/
 .flutter-plugins-dependencies
+.flutter-plugins
 .pub-cache/
 .pub/
 /build/
+**/build/
 /coverage/
+coverage.lcov
+# Keep pubspec.lock: this is an application, so dependency versions are shared.
 
 # Symbolication related
 app.*.symbols
@@ -46,3 +52,28 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# Local environment files (commit only sanitized examples).
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.sample
+
+# Signing credentials and exported application packages.
+key.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.mobileprovision
+*.apk
+*.aab
+*.apks
+*.ipa
+*.msix
+*.msixbundle
+
+# Local Flutter SDK managers.
+.fvm/
+.puro/

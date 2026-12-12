@@ -33,3 +33,19 @@ flutter build web
 Tests cover creating, editing, searching, deleting, persistence after reload, pinning, archiving, restoration, and mobile editing with the keyboard open.
 
 Notes stay on the current device or browser origin. There is no account or cloud sync. Clearing app data or browser site storage removes the notes. The release website is generated in `build/web`.
+
+## Git
+
+Commit application source, assets, tests, platform projects, `.metadata`, and `pubspec.lock`. The lockfile keeps dependency versions consistent across checkouts. Keep Flutter's Windows plugin registration files tracked as part of the platform project.
+
+The ignore files exclude build output, tool caches, IDE state, local SDK paths, environment files, and signing credentials. Use `.env.example` for sanitized environment examples. Keep signing credentials outside Git and distribute release packages separately.
+
+Before committing, review the staged files:
+
+```sh
+git add .
+git diff --cached --stat
+git diff --cached --check
+```
+
+After cloning, run `flutter pub get` to restore dependencies and generated local configuration. `.gitattributes` normalizes source line endings while preserving binary assets.
